@@ -1,4 +1,4 @@
-## GSP329 : Use Machine Learning APIs on Google Cloud: Challenge Lab
+## GSP091 : Creating and Alerting on Logs-based Metrics
 
 ### ⚠️ Wait! Before You Copy The Code:
 **Did this 1-click script save your time and effort?** 
